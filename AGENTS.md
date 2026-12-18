@@ -19,7 +19,8 @@ Vidya Kendra marketing website (live: `https://www.vidyakendra.com/`). Goal: imp
 - ✅ Mirror-0: full offline mirror built in `mirror/` and verified with `webapp-testing`.
 - ✅ Decisions: fixes will be applied to the **mirror as a local working copy**; deployment is **local only for now**; first commit is `AGENTS.md` only.
 - ⛔ P0-1 remains blocked: client chose to keep the phone-number question open.
-- ⏳ No fixes applied yet; P0-2 is next.
+- ✅ P0-2 fixed in the mirror: “2026 Admissions Open” now links to `/contact`; verified by clicking through in the offline mirror.
+- 🔄 P0-3 is next: harden the contact form (in-flight guard, failure feedback, validation); server-side validation/rate limiting needs a client decision because EmailJS has no local backend.
 - Git: branch `main`, baseline commit `901d43c` (`AGENTS.md` only) created.
 
 ## Conventions
@@ -48,7 +49,7 @@ Vidya Kendra marketing website (live: `https://www.vidyakendra.com/`). Goal: imp
 ### P0 — Fix first
 
 - [ ] P0-1 — Align displayed phone number with `tel:` and WhatsApp links. **Blocked:** client must confirm the official number (`9555875087` is displayed; `8010211155` is dialed).
-- [ ] P0-2 — Fix “2026 Admissions Open” CTA: currently navigates to `/video-lectures` instead of an admissions/enquiry path.
+- ✅ P0-2 — Fix “2026 Admissions Open” CTA: retargeted from `/video-lectures` to the enquiry path `/contact` in the mirror (`mirror/site/index.html` and `mirror/site/assets/23eff6b52975f2b1.js`).
 - [ ] P0-3 — Contact form: disable submit while in flight, show failure feedback, and add server-side validation/rate limiting (currently two rapid clicks sent two EmailJS POSTs; failures are silent).
 - [ ] P0-4 — Replace placeholder/dead social links (`https://facebook.com/YOUR_FACEBOOK_LINK`; footer Facebook icon `href="#"`).
 
@@ -84,4 +85,5 @@ Vidya Kendra marketing website (live: `https://www.vidyakendra.com/`). Goal: imp
 
 - 2026-12-18 — Created this `AGENTS.md` from the live audit and mirror state. Recorded decisions from the client: keep phone-number question blocked, use mirror as working copy, local-only deployment, full offline mirror in `mirror/`, and `AGENTS.md`-only baseline commit. Assumptions: all dates use `YYYY-MM-DD`; no live site or lead-form submission during verification.
 - 2026-12-18 — Built the full offline mirror with a Playwright crawler (`mirror/tools/build_mirror.py`, `mirror/serve.py`, `mirror/README.md`), replacing the earlier wget snapshot as the working copy. Captured 481 mapped resources (21 MB): 5 rewritten HTML pages, all `srcset` variants, lazy chunks, PDFs, favicon, external fonts/thumbnails. Verified with `webapp-testing`: all 5 routes serve 200 offline, no broken images, no HTTP errors, no hydration errors. Assumption: outbound social/YouTube watch links stay external; Google Maps dynamic tiles remain partial because the API key is referrer-locked to the live domain. Code-mentor-style review found no blocker in the mirror tooling; the only observed console errors are the expected Maps referrer errors.
+- 2026-12-18 — P0-2: retargeted the “2026 Admissions Open” CTA from `/video-lectures` to `/contact` in both the prerendered anchor (`mirror/site/index.html`) and the React hydration chunk (`mirror/site/assets/23eff6b52975f2b1.js`); the orphaned duplicate `mirror/site/assets/42099b4af021e53f.html` was left unchanged because it is not in `manifest.json` and is not served. `code-mentor` review: fixing only one of HTML/JS would leave the initial DOM wrong or let hydration restore the wrong target. Verified with `webapp-testing`: CTA href is `/contact` after hydration, clicking lands on `/contact` with the Contact H1, nav “Video Lectures” links remain `/video-lectures`, all 5 routes still 200, no hydration/other console errors (only expected Google Maps referrer errors). Assumption: `/contact` is the enquiry destination because no `/admissions` route exists in the mirror and the adjacent “BOOK FREE DEMO” CTA already uses `/contact`.
 
