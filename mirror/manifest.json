@@ -1,0 +1,2407 @@
+{
+  "/": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/index.html",
+    "url": "https://www.vidyakendra.com/"
+  },
+  "/(IIT-Main)-Maths.pdf": {
+    "ctype": "application/pdf",
+    "file": "site/assets/83ba0c96c0cefff6.pdf",
+    "url": "https://www.vidyakendra.com/(IIT-Main)-Maths.pdf"
+  },
+  "/?_rsc=126hi": {
+    "ctype": "text/x-component",
+    "file": "site/assets/c23596204c030f13.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=126hi"
+  },
+  "/?_rsc=17qq4": {
+    "ctype": "text/x-component",
+    "file": "site/assets/df52d1df361f0431.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=17qq4"
+  },
+  "/?_rsc=1lmun": {
+    "ctype": "text/x-component",
+    "file": "site/assets/3b993462d086dae5.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=1lmun"
+  },
+  "/?_rsc=1pn8p": {
+    "ctype": "text/x-component",
+    "file": "site/assets/5d0c2f1eebcdf6bf.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=1pn8p"
+  },
+  "/?_rsc=1r34m": {
+    "ctype": "text/x-component",
+    "file": "site/assets/7c9425e89afddf19.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=1r34m"
+  },
+  "/?_rsc=1slf1": {
+    "ctype": "text/x-component",
+    "file": "site/assets/8c73c077b8ff5b25.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=1slf1"
+  },
+  "/?_rsc=93zss": {
+    "ctype": "text/x-component",
+    "file": "site/assets/8487d0edd39b872a.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=93zss"
+  },
+  "/?_rsc=i5r6x": {
+    "ctype": "text/x-component",
+    "file": "site/assets/68aaff8618ae9a49.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=i5r6x"
+  },
+  "/?_rsc=iao03": {
+    "ctype": "text/x-component",
+    "file": "site/assets/5ab23456f3b07969.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=iao03"
+  },
+  "/?_rsc=ivliq": {
+    "ctype": "text/x-component",
+    "file": "site/assets/eb69642edaf1f8aa.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=ivliq"
+  },
+  "/?_rsc=m0ktk": {
+    "ctype": "text/x-component",
+    "file": "site/assets/84d807deee77f5c2.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=m0ktk"
+  },
+  "/?_rsc=otxpx": {
+    "ctype": "text/x-component",
+    "file": "site/assets/7caa9ebaa5ba446b.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=otxpx"
+  },
+  "/?_rsc=oyuj2": {
+    "ctype": "text/x-component",
+    "file": "site/assets/c6547c51d39614ac.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=oyuj2"
+  },
+  "/?_rsc=sm5cb": {
+    "ctype": "text/x-component",
+    "file": "site/assets/b46c3e0cdb836a25.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=sm5cb"
+  },
+  "/?_rsc=sr25h": {
+    "ctype": "text/x-component",
+    "file": "site/assets/5c936db72ea63172.htc",
+    "url": "https://www.vidyakendra.com/?_rsc=sr25h"
+  },
+  "/NEET-Bio.pdf": {
+    "ctype": "application/pdf",
+    "file": "site/assets/bf85779f2c1d85e8.pdf",
+    "url": "https://www.vidyakendra.com/NEET-Bio.pdf"
+  },
+  "/Phy-Chem.pdf": {
+    "ctype": "application/pdf",
+    "file": "site/assets/75c8fc8b7b63a1be.pdf",
+    "url": "https://www.vidyakendra.com/Phy-Chem.pdf"
+  },
+  "/_next/image?url=%2FFaculty2.jpeg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/3c21f62eea3ddda8.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFaculty2.jpeg&w=1080&q=75"
+  },
+  "/_next/image?url=%2FFaculty2.jpeg&w=1200&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/13f06398bd47798d.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFaculty2.jpeg&w=1200&q=75"
+  },
+  "/_next/image?url=%2FFaculty2.jpeg&w=1920&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/be0ce3f2372c16b1.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFaculty2.jpeg&w=1920&q=75"
+  },
+  "/_next/image?url=%2FFaculty2.jpeg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/38aecbd3a13d8ba1.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFaculty2.jpeg&w=2048&q=75"
+  },
+  "/_next/image?url=%2FFaculty2.jpeg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/d09ce4945ac76c87.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFaculty2.jpeg&w=3840&q=75"
+  },
+  "/_next/image?url=%2FFaculty2.jpeg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/067037b053ccd3ce.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFaculty2.jpeg&w=640&q=75"
+  },
+  "/_next/image?url=%2FFaculty2.jpeg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/b18ee79666f37954.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFaculty2.jpeg&w=750&q=75"
+  },
+  "/_next/image?url=%2FFaculty2.jpeg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/07976d7857f46cc4.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFaculty2.jpeg&w=828&q=75"
+  },
+  "/_next/image?url=%2FFoundation.webp&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/59c6cbf18d604ecf.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFoundation.webp&w=1080&q=75"
+  },
+  "/_next/image?url=%2FFoundation.webp&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/454d3cf6ad553946.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFoundation.webp&w=1200&q=75"
+  },
+  "/_next/image?url=%2FFoundation.webp&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/af53ff625d4ec254.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFoundation.webp&w=1920&q=75"
+  },
+  "/_next/image?url=%2FFoundation.webp&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/6f41cacb3bf4cb99.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFoundation.webp&w=2048&q=75"
+  },
+  "/_next/image?url=%2FFoundation.webp&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/cffb35c7f950d06a.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFoundation.webp&w=3840&q=75"
+  },
+  "/_next/image?url=%2FFoundation.webp&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/08aa9f0d4a3bad7a.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFoundation.webp&w=640&q=75"
+  },
+  "/_next/image?url=%2FFoundation.webp&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/903e601d9174640d.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFoundation.webp&w=750&q=75"
+  },
+  "/_next/image?url=%2FFoundation.webp&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/f196f10c06d6a694.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FFoundation.webp&w=828&q=75"
+  },
+  "/_next/image?url=%2FJEE2.png&w=1080&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/cd9191be7963a85c.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FJEE2.png&w=1080&q=75"
+  },
+  "/_next/image?url=%2FJEE2.png&w=1200&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/c056aed5217f929b.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FJEE2.png&w=1200&q=75"
+  },
+  "/_next/image?url=%2FJEE2.png&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/4fcd8a329b4880cb.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FJEE2.png&w=1920&q=75"
+  },
+  "/_next/image?url=%2FJEE2.png&w=2048&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/dac420b58e422899.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FJEE2.png&w=2048&q=75"
+  },
+  "/_next/image?url=%2FJEE2.png&w=3840&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/231d7642627c6ab7.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FJEE2.png&w=3840&q=75"
+  },
+  "/_next/image?url=%2FJEE2.png&w=640&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/dbbde6212c36093c.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FJEE2.png&w=640&q=75"
+  },
+  "/_next/image?url=%2FJEE2.png&w=750&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/7f5bd01300cf5b88.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FJEE2.png&w=750&q=75"
+  },
+  "/_next/image?url=%2FJEE2.png&w=828&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/cdf7642c832a1e4e.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FJEE2.png&w=828&q=75"
+  },
+  "/_next/image?url=%2FManasMadan.jpeg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/14b99769667f843d.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FManasMadan.jpeg&w=1080&q=75"
+  },
+  "/_next/image?url=%2FManasMadan.jpeg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/4e5c9e98ca7519bf.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FManasMadan.jpeg&w=1200&q=75"
+  },
+  "/_next/image?url=%2FManasMadan.jpeg&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/6656fcec61ab5817.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FManasMadan.jpeg&w=1920&q=75"
+  },
+  "/_next/image?url=%2FManasMadan.jpeg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/bb22b889a3b4dcbf.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FManasMadan.jpeg&w=2048&q=75"
+  },
+  "/_next/image?url=%2FManasMadan.jpeg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/259ece1dd87c93bd.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FManasMadan.jpeg&w=3840&q=75"
+  },
+  "/_next/image?url=%2FManasMadan.jpeg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/0ac494acd8d557b5.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FManasMadan.jpeg&w=640&q=75"
+  },
+  "/_next/image?url=%2FManasMadan.jpeg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/b740d56e430c2d9a.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FManasMadan.jpeg&w=750&q=75"
+  },
+  "/_next/image?url=%2FManasMadan.jpeg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/a555f396cfdd0fa2.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FManasMadan.jpeg&w=828&q=75"
+  },
+  "/_next/image?url=%2FNeet.jpeg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/39432a3ce21a1f74.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FNeet.jpeg&w=1080&q=75"
+  },
+  "/_next/image?url=%2FNeet.jpeg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/f9a20bd3b7fac444.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FNeet.jpeg&w=1200&q=75"
+  },
+  "/_next/image?url=%2FNeet.jpeg&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/7c0855d532ad1fe3.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FNeet.jpeg&w=1920&q=75"
+  },
+  "/_next/image?url=%2FNeet.jpeg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/aab02bdc01b10930.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FNeet.jpeg&w=2048&q=75"
+  },
+  "/_next/image?url=%2FNeet.jpeg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/a133a1c77e8504de.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FNeet.jpeg&w=3840&q=75"
+  },
+  "/_next/image?url=%2FNeet.jpeg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/02881ec461ed0d48.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FNeet.jpeg&w=640&q=75"
+  },
+  "/_next/image?url=%2FNeet.jpeg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/546abf13cb025fef.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FNeet.jpeg&w=750&q=75"
+  },
+  "/_next/image?url=%2FNeet.jpeg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/b47758505e647e8f.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FNeet.jpeg&w=828&q=75"
+  },
+  "/_next/image?url=%2FVK-LOGO.png&w=1080&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/2761b03028e0923e.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FVK-LOGO.png&w=1080&q=75"
+  },
+  "/_next/image?url=%2FVK-LOGO.png&w=1200&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/88766eede88e9cab.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FVK-LOGO.png&w=1200&q=75"
+  },
+  "/_next/image?url=%2FVK-LOGO.png&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/8a8eb5ccee8c4a74.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FVK-LOGO.png&w=1920&q=75"
+  },
+  "/_next/image?url=%2FVK-LOGO.png&w=2048&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/d8e7071b5d8dbc06.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FVK-LOGO.png&w=2048&q=75"
+  },
+  "/_next/image?url=%2FVK-LOGO.png&w=3840&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/7c4ab3e26f766f2b.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FVK-LOGO.png&w=3840&q=75"
+  },
+  "/_next/image?url=%2FVK-LOGO.png&w=640&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/fb3bfdd8c5a50d2b.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FVK-LOGO.png&w=640&q=75"
+  },
+  "/_next/image?url=%2FVK-LOGO.png&w=750&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/d1bbd1120461b1fe.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FVK-LOGO.png&w=750&q=75"
+  },
+  "/_next/image?url=%2FVK-LOGO.png&w=828&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/aaa18b3ed6ff4d53.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2FVK-LOGO.png&w=828&q=75"
+  },
+  "/_next/image?url=%2Fabout-us.jpg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/c821b452a4862e1c.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fabout-us.jpg&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fabout-us.jpg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/466844ef7641193d.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fabout-us.jpg&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fabout-us.jpg&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/b3fb07984b124938.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fabout-us.jpg&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fabout-us.jpg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/57c87f0e2af14497.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fabout-us.jpg&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fabout-us.jpg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/c5f9f77392a25c62.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fabout-us.jpg&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fabout-us.jpg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/a9284018ed2e9753.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fabout-us.jpg&w=640&q=75"
+  },
+  "/_next/image?url=%2Fabout-us.jpg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/1c4cbceabc2bed08.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fabout-us.jpg&w=750&q=75"
+  },
+  "/_next/image?url=%2Fabout-us.jpg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/0d96158b25b997d2.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fabout-us.jpg&w=828&q=75"
+  },
+  "/_next/image?url=%2Fcarousel2.jpeg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/b1b305bfc6cc144d.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel2.jpeg&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fcarousel2.jpeg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/5a26766b1c696979.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel2.jpeg&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fcarousel2.jpeg&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/b9e8f1036adfaa2f.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel2.jpeg&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fcarousel2.jpeg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/6f7562941e52c709.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel2.jpeg&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fcarousel2.jpeg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/33450cf9ceb2efd6.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel2.jpeg&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fcarousel2.jpeg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/b40a59518f1f96fc.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel2.jpeg&w=640&q=75"
+  },
+  "/_next/image?url=%2Fcarousel2.jpeg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/35b71a0d2fcc80dc.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel2.jpeg&w=750&q=75"
+  },
+  "/_next/image?url=%2Fcarousel2.jpeg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/9781e68f5b07a3e0.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel2.jpeg&w=828&q=75"
+  },
+  "/_next/image?url=%2Fcarousel3.jpeg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/4eab0212aef84c57.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel3.jpeg&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fcarousel3.jpeg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/abea4287b9535537.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel3.jpeg&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fcarousel3.jpeg&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/d44740ce30e210d8.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel3.jpeg&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fcarousel3.jpeg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/49dc40b86af778b0.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel3.jpeg&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fcarousel3.jpeg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/f1add8b59cfa830f.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel3.jpeg&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fcarousel3.jpeg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/e53174d6878e01a9.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel3.jpeg&w=640&q=75"
+  },
+  "/_next/image?url=%2Fcarousel3.jpeg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/f418c2789b9cf775.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel3.jpeg&w=750&q=75"
+  },
+  "/_next/image?url=%2Fcarousel3.jpeg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/f0a8ecf0727428e1.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel3.jpeg&w=828&q=75"
+  },
+  "/_next/image?url=%2Fcarousel4.jpeg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/49c93931d67053e5.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel4.jpeg&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fcarousel4.jpeg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/b67a71b0622b3c37.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel4.jpeg&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fcarousel4.jpeg&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/ba33d8f1e41eb1eb.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel4.jpeg&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fcarousel4.jpeg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/5ff4986952fb527b.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel4.jpeg&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fcarousel4.jpeg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/e2dc1b10a35af60b.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel4.jpeg&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fcarousel4.jpeg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/2b9f2976248f4f2e.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel4.jpeg&w=640&q=75"
+  },
+  "/_next/image?url=%2Fcarousel4.jpeg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/724e3641f94f5d44.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel4.jpeg&w=750&q=75"
+  },
+  "/_next/image?url=%2Fcarousel4.jpeg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/280e2690a1098547.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel4.jpeg&w=828&q=75"
+  },
+  "/_next/image?url=%2Fcarousel5.jpeg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/0de0a73718269bcf.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel5.jpeg&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fcarousel5.jpeg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/1237069341a0d468.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel5.jpeg&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fcarousel5.jpeg&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/0e41fbdccb96b15e.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel5.jpeg&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fcarousel5.jpeg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/cf2f0307b668581b.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel5.jpeg&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fcarousel5.jpeg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/7952aa0bba7eb766.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel5.jpeg&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fcarousel5.jpeg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/9b0c47e4351e45a5.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel5.jpeg&w=640&q=75"
+  },
+  "/_next/image?url=%2Fcarousel5.jpeg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/001d813cfa4d4f0f.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel5.jpeg&w=750&q=75"
+  },
+  "/_next/image?url=%2Fcarousel5.jpeg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/66f8c81fb1e2e2e2.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel5.jpeg&w=828&q=75"
+  },
+  "/_next/image?url=%2Fcarousel6.jpeg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/079f843cd32b76d9.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel6.jpeg&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fcarousel6.jpeg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/8777e555fbc83e29.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel6.jpeg&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fcarousel6.jpeg&w=1920&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/3d9c83513277af7f.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel6.jpeg&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fcarousel6.jpeg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/9171827337d59b51.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel6.jpeg&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fcarousel6.jpeg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/f59d39b838fed398.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel6.jpeg&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fcarousel6.jpeg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/3d469d9819252b71.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel6.jpeg&w=640&q=75"
+  },
+  "/_next/image?url=%2Fcarousel6.jpeg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/dc3d2e3e585fd781.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel6.jpeg&w=750&q=75"
+  },
+  "/_next/image?url=%2Fcarousel6.jpeg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/13176e23dc12f682.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcarousel6.jpeg&w=828&q=75"
+  },
+  "/_next/image?url=%2Fcrashcourse.webp&w=1080&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/694c7b8385082b43.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcrashcourse.webp&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fcrashcourse.webp&w=1200&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/cbdc21023c284fd6.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcrashcourse.webp&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fcrashcourse.webp&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/f041eadb16787d19.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcrashcourse.webp&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fcrashcourse.webp&w=2048&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/3c0755de24d59bc1.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcrashcourse.webp&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fcrashcourse.webp&w=3840&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/8719d8ec694d6d4f.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcrashcourse.webp&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fcrashcourse.webp&w=640&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/1b36e487530f269f.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcrashcourse.webp&w=640&q=75"
+  },
+  "/_next/image?url=%2Fcrashcourse.webp&w=750&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/ef4f3f5b0cf49287.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcrashcourse.webp&w=750&q=75"
+  },
+  "/_next/image?url=%2Fcrashcourse.webp&w=828&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/d1e01160e945e5f3.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fcrashcourse.webp&w=828&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature1.png&w=1080&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/2776f6ae9c49db0e.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature1.png&w=1080&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature1.png&w=1200&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/35555e6487c89b33.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature1.png&w=1200&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature1.png&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/ed830024aa460b1f.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature1.png&w=1920&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature1.png&w=2048&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/69d48da9b359f15c.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature1.png&w=2048&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature1.png&w=3840&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/c4318a4a3ac1a116.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature1.png&w=3840&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature1.png&w=640&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/1adf980661d0dae3.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature1.png&w=640&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature1.png&w=750&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/f1a60b0cb9525126.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature1.png&w=750&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature1.png&w=828&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/c6c69917b06e23ba.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature1.png&w=828&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature2.png&w=1080&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/673747806c32ac0e.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature2.png&w=1080&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature2.png&w=1200&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/1ff29b220567d5c5.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature2.png&w=1200&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature2.png&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/c9e11708542ea727.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature2.png&w=1920&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature2.png&w=2048&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/3ed9c03fd240a031.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature2.png&w=2048&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature2.png&w=3840&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/296db0e54125aea1.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature2.png&w=3840&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature2.png&w=640&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/6797352b8ac82d61.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature2.png&w=640&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature2.png&w=750&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/536ee991eee12370.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature2.png&w=750&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature2.png&w=828&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/124f9777cae225e7.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature2.png&w=828&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature3.png&w=1080&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/57d6062cf82ee568.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature3.png&w=1080&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature3.png&w=1200&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/091562551893df84.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature3.png&w=1200&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature3.png&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/49ff7c38388f7f29.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature3.png&w=1920&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature3.png&w=2048&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/f16fac83bd289291.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature3.png&w=2048&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature3.png&w=3840&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/a8b6df5e408f491b.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature3.png&w=3840&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature3.png&w=640&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/f5cfbeeff5f1db01.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature3.png&w=640&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature3.png&w=750&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/c570fb75a63edf4c.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature3.png&w=750&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature3.png&w=828&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/b9e1e208de969c75.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature3.png&w=828&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature4.png&w=1080&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/865cdeb78f3e2e04.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature4.png&w=1080&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature4.png&w=1200&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/d33b99777d4388e4.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature4.png&w=1200&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature4.png&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/e6b6419a8b7c3f23.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature4.png&w=1920&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature4.png&w=2048&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/2c82cec62dd82874.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature4.png&w=2048&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature4.png&w=3840&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/618efc429117c81f.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature4.png&w=3840&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature4.png&w=640&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/e3d8e04c243a5f19.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature4.png&w=640&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature4.png&w=750&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/c8517199b27f7d66.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature4.png&w=750&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature4.png&w=828&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/3a54818e74058f58.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature4.png&w=828&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature5.png&w=1080&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/991b6950fd6a11e5.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature5.png&w=1080&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature5.png&w=1200&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/5d75a1f086024f3a.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature5.png&w=1200&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature5.png&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/8c114074c37ee8a7.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature5.png&w=1920&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature5.png&w=2048&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/b9f8015e539ad665.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature5.png&w=2048&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature5.png&w=3840&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/935589385eb5cb9b.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature5.png&w=3840&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature5.png&w=640&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/7e85d050c48e1c36.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature5.png&w=640&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature5.png&w=750&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/84302c1c0594ecea.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature5.png&w=750&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature5.png&w=828&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/8af7e2d645751a73.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature5.png&w=828&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature6.png&w=1080&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/343f73eae4d5be45.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature6.png&w=1080&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature6.png&w=1200&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/4ac7f53ff4e00f34.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature6.png&w=1200&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature6.png&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/d40f6d78f58e4d4b.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature6.png&w=1920&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature6.png&w=2048&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/89d7606e9128fc9d.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature6.png&w=2048&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature6.png&w=3840&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/d81dc0fa93bbafc0.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature6.png&w=3840&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature6.png&w=640&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/72e3488a944b81d5.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature6.png&w=640&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature6.png&w=750&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/324f26fb8f0c3b28.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature6.png&w=750&q=75"
+  },
+  "/_next/image?url=%2Ffeatures%2Ffeature6.png&w=828&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/57c3be388d815af2.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Ffeatures%2Ffeature6.png&w=828&q=75"
+  },
+  "/_next/image?url=%2Fresult2.jpeg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/80ca2c7815babf8e.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult2.jpeg&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fresult2.jpeg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/b85bd85b11563fac.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult2.jpeg&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fresult2.jpeg&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/17b7079fc6129a8a.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult2.jpeg&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fresult2.jpeg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/6a987f958fb789e4.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult2.jpeg&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fresult2.jpeg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/2951d9ac7777aa22.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult2.jpeg&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fresult2.jpeg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/c472ac3255c068b5.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult2.jpeg&w=640&q=75"
+  },
+  "/_next/image?url=%2Fresult2.jpeg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/519a86a4469a0bf0.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult2.jpeg&w=828&q=75"
+  },
+  "/_next/image?url=%2Fresult3.png&w=1080&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/a39051ad2a1ba757.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult3.png&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fresult3.png&w=1200&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/e125cdd8e98fbe77.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult3.png&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fresult3.png&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/46664479c880ee68.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult3.png&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fresult3.png&w=2048&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/f4affcd165ed6b8b.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult3.png&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fresult3.png&w=3840&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/e7e68bcf80b7689d.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult3.png&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fresult3.png&w=640&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/9256af3564db5b33.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult3.png&w=640&q=75"
+  },
+  "/_next/image?url=%2Fresult3.png&w=750&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/f7cd954baf515f2c.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult3.png&w=750&q=75"
+  },
+  "/_next/image?url=%2Fresult3.png&w=828&q=75": {
+    "ctype": "image/png",
+    "file": "site/assets/2b6477f9484e826a.png",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fresult3.png&w=828&q=75"
+  },
+  "/_next/image?url=%2Fvidya-kendra-founder.jpg&w=1080&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/de2f726a6454e99b.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fvidya-kendra-founder.jpg&w=1080&q=75"
+  },
+  "/_next/image?url=%2Fvidya-kendra-founder.jpg&w=1200&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/758afe1d56096ded.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fvidya-kendra-founder.jpg&w=1200&q=75"
+  },
+  "/_next/image?url=%2Fvidya-kendra-founder.jpg&w=1920&q=75": {
+    "ctype": "image/webp",
+    "file": "site/assets/96356fa41b3f0c77.webp",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fvidya-kendra-founder.jpg&w=1920&q=75"
+  },
+  "/_next/image?url=%2Fvidya-kendra-founder.jpg&w=2048&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/2a92cf278dc36013.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fvidya-kendra-founder.jpg&w=2048&q=75"
+  },
+  "/_next/image?url=%2Fvidya-kendra-founder.jpg&w=3840&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/e9edee1360418f36.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fvidya-kendra-founder.jpg&w=3840&q=75"
+  },
+  "/_next/image?url=%2Fvidya-kendra-founder.jpg&w=640&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/dc05db182dc74932.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fvidya-kendra-founder.jpg&w=640&q=75"
+  },
+  "/_next/image?url=%2Fvidya-kendra-founder.jpg&w=750&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/f056f2352d9f19e0.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fvidya-kendra-founder.jpg&w=750&q=75"
+  },
+  "/_next/image?url=%2Fvidya-kendra-founder.jpg&w=828&q=75": {
+    "ctype": "image/jpeg",
+    "file": "site/assets/065835beba958bed.jpg",
+    "url": "https://www.vidyakendra.com/_next/image?url=%2Fvidya-kendra-founder.jpg&w=828&q=75"
+  },
+  "/_next/static/chunks/00bf3e3816847ebe.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/f2b3dfae1327c1a6.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/00bf3e3816847ebe.js"
+  },
+  "/_next/static/chunks/59cf1df7b05fad0b.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/1b4e16aac6da9ec4.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/59cf1df7b05fad0b.js"
+  },
+  "/_next/static/chunks/5baadc4aa7b51be7.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/29c6a74c400c2603.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/5baadc4aa7b51be7.js"
+  },
+  "/_next/static/chunks/638620a1c62cff3c.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/65b1ba403180137c.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/638620a1c62cff3c.js"
+  },
+  "/_next/static/chunks/70d896bdda86e358.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/06f7133c87856ccd.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/70d896bdda86e358.js"
+  },
+  "/_next/static/chunks/75abba60d608fd11.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/2497ea8fcc23c638.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/75abba60d608fd11.js"
+  },
+  "/_next/static/chunks/806bdb8e4a6a9b95.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/3bea02796a81eaed.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/806bdb8e4a6a9b95.js"
+  },
+  "/_next/static/chunks/a6dad97d9634a72d.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/ae8e6e6801b8eb9b.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/a6dad97d9634a72d.js"
+  },
+  "/_next/static/chunks/aee6c7720838f8a2.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/f4c4f049bf4ba133.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/aee6c7720838f8a2.js"
+  },
+  "/_next/static/chunks/b7762e622238a7c3.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/9ca5546a85e92635.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/b7762e622238a7c3.js"
+  },
+  "/_next/static/chunks/c6de7d6db79e7843.css": {
+    "ctype": "text/css; charset=utf-8",
+    "file": "site/assets/79eef3d1e7f82650.css",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/c6de7d6db79e7843.css"
+  },
+  "/_next/static/chunks/d2be314c3ece3fbe.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/c696deb25267572c.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/d2be314c3ece3fbe.js"
+  },
+  "/_next/static/chunks/db99657a929414b3.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/56fa02805ce11338.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/db99657a929414b3.js"
+  },
+  "/_next/static/chunks/dff18589169bc630.css": {
+    "ctype": "text/css; charset=utf-8",
+    "file": "site/assets/e95857db3b322b94.css",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/dff18589169bc630.css"
+  },
+  "/_next/static/chunks/e7fe1aa23158b6b4.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/23eff6b52975f2b1.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/e7fe1aa23158b6b4.js"
+  },
+  "/_next/static/chunks/eca72782abba75ad.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/18cc56dd5295cfbb.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/eca72782abba75ad.js"
+  },
+  "/_next/static/chunks/ff1a16fafef87110.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/99e94e18c71a562f.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/ff1a16fafef87110.js"
+  },
+  "/_next/static/chunks/turbopack-dbcd8550ac968d2d.js": {
+    "ctype": "application/javascript; charset=utf-8",
+    "file": "site/assets/2dda68b8cd5e85ce.js",
+    "url": "https://www.vidyakendra.com/_next/static/chunks/turbopack-dbcd8550ac968d2d.js"
+  },
+  "/about": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/about.html",
+    "url": "https://www.vidyakendra.com/about"
+  },
+  "/about.html": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/about.html",
+    "url": "https://www.vidyakendra.com/about"
+  },
+  "/about?_rsc=126hi": {
+    "ctype": "text/x-component",
+    "file": "site/assets/7b08ea74b4869fc4.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=126hi"
+  },
+  "/about?_rsc=15ecd": {
+    "ctype": "text/x-component",
+    "file": "site/assets/ec3f610509e84f69.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=15ecd"
+  },
+  "/about?_rsc=17qq4": {
+    "ctype": "text/x-component",
+    "file": "site/assets/8c9dff864e6906b0.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=17qq4"
+  },
+  "/about?_rsc=1jb69": {
+    "ctype": "text/x-component",
+    "file": "site/assets/3f633e544d236e78.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=1jb69"
+  },
+  "/about?_rsc=1jrzm": {
+    "ctype": "text/x-component",
+    "file": "site/assets/034ba874c2375c19.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=1jrzm"
+  },
+  "/about?_rsc=1pn8p": {
+    "ctype": "text/x-component",
+    "file": "site/assets/d4f6eeb5a4e24685.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=1pn8p"
+  },
+  "/about?_rsc=1pr6k": {
+    "ctype": "text/x-component",
+    "file": "site/assets/6af0a8d0a04547c2.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=1pr6k"
+  },
+  "/about?_rsc=1r34m": {
+    "ctype": "text/x-component",
+    "file": "site/assets/64f1b24f74bbdf4d.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=1r34m"
+  },
+  "/about?_rsc=1slf1": {
+    "ctype": "text/x-component",
+    "file": "site/assets/98faa0a6b9069805.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=1slf1"
+  },
+  "/about?_rsc=3e2pv": {
+    "ctype": "text/x-component",
+    "file": "site/assets/2b5f21f201ed9051.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=3e2pv"
+  },
+  "/about?_rsc=3izj0": {
+    "ctype": "text/x-component",
+    "file": "site/assets/d57dc17eaa8f1a0c.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=3izj0"
+  },
+  "/about?_rsc=7122k": {
+    "ctype": "text/x-component",
+    "file": "site/assets/d533d38c590a18d0.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=7122k"
+  },
+  "/about?_rsc=75yvq": {
+    "ctype": "text/x-component",
+    "file": "site/assets/8e6569df66018eb2.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=75yvq"
+  },
+  "/about?_rsc=hyi7y": {
+    "ctype": "text/x-component",
+    "file": "site/assets/9edc43ce045c0292.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=hyi7y"
+  },
+  "/about?_rsc=i5r6x": {
+    "ctype": "text/x-component",
+    "file": "site/assets/f39004766c440866.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=i5r6x"
+  },
+  "/about?_rsc=iao03": {
+    "ctype": "text/x-component",
+    "file": "site/assets/010c5637d30b17df.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=iao03"
+  },
+  "/about?_rsc=m0ktk": {
+    "ctype": "text/x-component",
+    "file": "site/assets/dcf17c6ea4ce7e78.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=m0ktk"
+  },
+  "/about?_rsc=otxpx": {
+    "ctype": "text/x-component",
+    "file": "site/assets/acee7e4e655dc132.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=otxpx"
+  },
+  "/about?_rsc=oyuj2": {
+    "ctype": "text/x-component",
+    "file": "site/assets/ad1309f3e89ff952.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=oyuj2"
+  },
+  "/about?_rsc=uudir": {
+    "ctype": "text/x-component",
+    "file": "site/assets/5772c0b3dd6de378.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=uudir"
+  },
+  "/about?_rsc=z8vpb": {
+    "ctype": "text/x-component",
+    "file": "site/assets/df33b5f3d480694f.htc",
+    "url": "https://www.vidyakendra.com/about?_rsc=z8vpb"
+  },
+  "/contact": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/contact.html",
+    "url": "https://www.vidyakendra.com/contact"
+  },
+  "/contact.html": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/contact.html",
+    "url": "https://www.vidyakendra.com/contact"
+  },
+  "/contact?_rsc=11x97": {
+    "ctype": "text/x-component",
+    "file": "site/assets/02869b51f61f0d62.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=11x97"
+  },
+  "/contact?_rsc=126hi": {
+    "ctype": "text/x-component",
+    "file": "site/assets/fb0aa9d4adc0d6e6.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=126hi"
+  },
+  "/contact?_rsc=1399r": {
+    "ctype": "text/x-component",
+    "file": "site/assets/aec98b76b339dd0f.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=1399r"
+  },
+  "/contact?_rsc=17qq4": {
+    "ctype": "text/x-component",
+    "file": "site/assets/539cd5b32c9a601d.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=17qq4"
+  },
+  "/contact?_rsc=193bv": {
+    "ctype": "text/x-component",
+    "file": "site/assets/e9bc768b9ee5c874.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=193bv"
+  },
+  "/contact?_rsc=1988o": {
+    "ctype": "text/x-component",
+    "file": "site/assets/4ec34a6256c70fe5.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=1988o"
+  },
+  "/contact?_rsc=1na90": {
+    "ctype": "text/x-component",
+    "file": "site/assets/4ed05c7504200b07.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=1na90"
+  },
+  "/contact?_rsc=1pd3d": {
+    "ctype": "text/x-component",
+    "file": "site/assets/6c104f61c4f82abe.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=1pd3d"
+  },
+  "/contact?_rsc=1pn8p": {
+    "ctype": "text/x-component",
+    "file": "site/assets/482e1ed7f9b868a4.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=1pn8p"
+  },
+  "/contact?_rsc=1r34m": {
+    "ctype": "text/x-component",
+    "file": "site/assets/661e82640c48799c.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=1r34m"
+  },
+  "/contact?_rsc=1slf1": {
+    "ctype": "text/x-component",
+    "file": "site/assets/54a2c76224596538.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=1slf1"
+  },
+  "/contact?_rsc=4433z": {
+    "ctype": "text/x-component",
+    "file": "site/assets/671d1a9a2155e2e5.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=4433z"
+  },
+  "/contact?_rsc=a4b31": {
+    "ctype": "text/x-component",
+    "file": "site/assets/b9ed97d3855dab18.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=a4b31"
+  },
+  "/contact?_rsc=a97w7": {
+    "ctype": "text/x-component",
+    "file": "site/assets/05a6802f40547a4a.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=a97w7"
+  },
+  "/contact?_rsc=f6glg": {
+    "ctype": "text/x-component",
+    "file": "site/assets/1fced5ba695f3234.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=f6glg"
+  },
+  "/contact?_rsc=i5r6x": {
+    "ctype": "text/x-component",
+    "file": "site/assets/5123f2ff79995aa0.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=i5r6x"
+  },
+  "/contact?_rsc=iao03": {
+    "ctype": "text/x-component",
+    "file": "site/assets/2d1b63ab4f436665.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=iao03"
+  },
+  "/contact?_rsc=m0ktk": {
+    "ctype": "text/x-component",
+    "file": "site/assets/e7a168aac625c4fb.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=m0ktk"
+  },
+  "/contact?_rsc=nn07o": {
+    "ctype": "text/x-component",
+    "file": "site/assets/91c341ff0a240489.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=nn07o"
+  },
+  "/contact?_rsc=otxpx": {
+    "ctype": "text/x-component",
+    "file": "site/assets/db9315aa7b21c5c2.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=otxpx"
+  },
+  "/contact?_rsc=oyuj2": {
+    "ctype": "text/x-component",
+    "file": "site/assets/34e7ddc048476ad1.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=oyuj2"
+  },
+  "/contact?_rsc=rnb2d": {
+    "ctype": "text/x-component",
+    "file": "site/assets/7a3d415f9685a181.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=rnb2d"
+  },
+  "/contact?_rsc=ufrug": {
+    "ctype": "text/x-component",
+    "file": "site/assets/fb4dcecc788f9f6b.htc",
+    "url": "https://www.vidyakendra.com/contact?_rsc=ufrug"
+  },
+  "/courses": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/courses.html",
+    "url": "https://www.vidyakendra.com/courses"
+  },
+  "/courses.html": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/courses.html",
+    "url": "https://www.vidyakendra.com/courses"
+  },
+  "/courses?_rsc=126hi": {
+    "ctype": "text/x-component",
+    "file": "site/assets/edd60382eda67b47.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=126hi"
+  },
+  "/courses?_rsc=17qq4": {
+    "ctype": "text/x-component",
+    "file": "site/assets/3937a37ee08dbce2.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=17qq4"
+  },
+  "/courses?_rsc=1dah7": {
+    "ctype": "text/x-component",
+    "file": "site/assets/ed47921dc8eac81f.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=1dah7"
+  },
+  "/courses?_rsc=1etl6": {
+    "ctype": "text/x-component",
+    "file": "site/assets/464faedefb5a5bbf.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=1etl6"
+  },
+  "/courses?_rsc=1jwwf": {
+    "ctype": "text/x-component",
+    "file": "site/assets/9906d22ce88d27d7.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=1jwwf"
+  },
+  "/courses?_rsc=1pn8p": {
+    "ctype": "text/x-component",
+    "file": "site/assets/400d228f817c805f.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=1pn8p"
+  },
+  "/courses?_rsc=1r34m": {
+    "ctype": "text/x-component",
+    "file": "site/assets/ffc2117e76d833c1.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=1r34m"
+  },
+  "/courses?_rsc=1r37y": {
+    "ctype": "text/x-component",
+    "file": "site/assets/f1175aef49a15678.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=1r37y"
+  },
+  "/courses?_rsc=1r84s": {
+    "ctype": "text/x-component",
+    "file": "site/assets/eb465fe543d6201b.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=1r84s"
+  },
+  "/courses?_rsc=1slf1": {
+    "ctype": "text/x-component",
+    "file": "site/assets/aa94fd6cfe264912.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=1slf1"
+  },
+  "/courses?_rsc=38b9y": {
+    "ctype": "text/x-component",
+    "file": "site/assets/e889851bd4ca84b3.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=38b9y"
+  },
+  "/courses?_rsc=i5r6x": {
+    "ctype": "text/x-component",
+    "file": "site/assets/db7b163bd4625397.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=i5r6x"
+  },
+  "/courses?_rsc=iao03": {
+    "ctype": "text/x-component",
+    "file": "site/assets/2a90172b376ce7b5.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=iao03"
+  },
+  "/courses?_rsc=kgcyp": {
+    "ctype": "text/x-component",
+    "file": "site/assets/40db6cb3fef1abdb.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=kgcyp"
+  },
+  "/courses?_rsc=kl9rv": {
+    "ctype": "text/x-component",
+    "file": "site/assets/2b79cefc6563d0da.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=kl9rv"
+  },
+  "/courses?_rsc=lhvah": {
+    "ctype": "text/x-component",
+    "file": "site/assets/5b20297f0dfb23b8.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=lhvah"
+  },
+  "/courses?_rsc=m0ktk": {
+    "ctype": "text/x-component",
+    "file": "site/assets/6fd353d5b8171355.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=m0ktk"
+  },
+  "/courses?_rsc=mwppq": {
+    "ctype": "text/x-component",
+    "file": "site/assets/7cf83cef173b1fd9.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=mwppq"
+  },
+  "/courses?_rsc=oqj3n": {
+    "ctype": "text/x-component",
+    "file": "site/assets/96842bdba5a3c281.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=oqj3n"
+  },
+  "/courses?_rsc=otxpx": {
+    "ctype": "text/x-component",
+    "file": "site/assets/a4d54893797092ad.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=otxpx"
+  },
+  "/courses?_rsc=oyuj2": {
+    "ctype": "text/x-component",
+    "file": "site/assets/10ebf28e3696b097.htc",
+    "url": "https://www.vidyakendra.com/courses?_rsc=oyuj2"
+  },
+  "/favicon.ico?favicon.0b3bf435.ico": {
+    "ctype": "image/x-icon",
+    "file": "site/assets/d3c68517a32c4b8a.ico",
+    "url": "https://www.vidyakendra.com/favicon.ico?favicon.0b3bf435.ico"
+  },
+  "/index.html": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/index.html",
+    "url": "https://www.vidyakendra.com/"
+  },
+  "/video-lectures": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/video-lectures.html",
+    "url": "https://www.vidyakendra.com/video-lectures"
+  },
+  "/video-lectures.html": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "site/video-lectures.html",
+    "url": "https://www.vidyakendra.com/video-lectures"
+  },
+  "/video-lectures?_rsc=126hi": {
+    "ctype": "text/x-component",
+    "file": "site/assets/1517cf3e774a3bf3.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=126hi"
+  },
+  "/video-lectures?_rsc=17qq4": {
+    "ctype": "text/x-component",
+    "file": "site/assets/711ecb8c5cb1cf6e.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=17qq4"
+  },
+  "/video-lectures?_rsc=1ky8e": {
+    "ctype": "text/x-component",
+    "file": "site/assets/0d0a9c9c977e2090.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=1ky8e"
+  },
+  "/video-lectures?_rsc=1op8g": {
+    "ctype": "text/x-component",
+    "file": "site/assets/1486f4a61282f3d6.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=1op8g"
+  },
+  "/video-lectures?_rsc=1ou59": {
+    "ctype": "text/x-component",
+    "file": "site/assets/aa0aa63b374d7797.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=1ou59"
+  },
+  "/video-lectures?_rsc=1pn8p": {
+    "ctype": "text/x-component",
+    "file": "site/assets/caa65791160947b1.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=1pn8p"
+  },
+  "/video-lectures?_rsc=1r34m": {
+    "ctype": "text/x-component",
+    "file": "site/assets/cebd055c8d90c04a.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=1r34m"
+  },
+  "/video-lectures?_rsc=1slf1": {
+    "ctype": "text/x-component",
+    "file": "site/assets/850afce677f102cd.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=1slf1"
+  },
+  "/video-lectures?_rsc=4z3k2": {
+    "ctype": "text/x-component",
+    "file": "site/assets/9eb8cc4a6bada983.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=4z3k2"
+  },
+  "/video-lectures?_rsc=9cyi4": {
+    "ctype": "text/x-component",
+    "file": "site/assets/bb1d581b82a6036d.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=9cyi4"
+  },
+  "/video-lectures?_rsc=emf92": {
+    "ctype": "text/x-component",
+    "file": "site/assets/a39946bb23855b85.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=emf92"
+  },
+  "/video-lectures?_rsc=erc27": {
+    "ctype": "text/x-component",
+    "file": "site/assets/c5d2ad2331a02aa5.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=erc27"
+  },
+  "/video-lectures?_rsc=fkdiq": {
+    "ctype": "text/x-component",
+    "file": "site/assets/5102b93e6e038846.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=fkdiq"
+  },
+  "/video-lectures?_rsc=g9tql": {
+    "ctype": "text/x-component",
+    "file": "site/assets/0c25e136b9e6a6d7.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=g9tql"
+  },
+  "/video-lectures?_rsc=i5r6x": {
+    "ctype": "text/x-component",
+    "file": "site/assets/7da8358f1f9c6926.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=i5r6x"
+  },
+  "/video-lectures?_rsc=iao03": {
+    "ctype": "text/x-component",
+    "file": "site/assets/1c850c4b8a5bd2ab.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=iao03"
+  },
+  "/video-lectures?_rsc=kgp83": {
+    "ctype": "text/x-component",
+    "file": "site/assets/6ab4b8bf35c84b03.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=kgp83"
+  },
+  "/video-lectures?_rsc=m0ktk": {
+    "ctype": "text/x-component",
+    "file": "site/assets/3df0f4625daf27f8.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=m0ktk"
+  },
+  "/video-lectures?_rsc=otxpx": {
+    "ctype": "text/x-component",
+    "file": "site/assets/fe9cbc065f7356b4.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=otxpx"
+  },
+  "/video-lectures?_rsc=oyuj2": {
+    "ctype": "text/x-component",
+    "file": "site/assets/4cd7f74793d13117.htc",
+    "url": "https://www.vidyakendra.com/video-lectures?_rsc=oyuj2"
+  },
+  "https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap": {
+    "ctype": "text/css; charset=utf-8",
+    "file": "external/8a76f40f3e0fe1fb.css",
+    "url": "https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+  },
+  "https://fonts.googleapis.com/css?family=Google+Sans+Text:400&text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&lang=en": {
+    "ctype": "text/css; charset=utf-8",
+    "file": "external/3041790c035eeda7.css",
+    "url": "https://fonts.googleapis.com/css?family=Google+Sans+Text:400&text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&lang=en"
+  },
+  "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=en": {
+    "ctype": "text/css; charset=utf-8",
+    "file": "external/782c4ec8c4741125.css",
+    "url": "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=en"
+  },
+  "https://fonts.gstatic.com/l/font?kit=5aUu9-KzpRiLCAt4Unrc-xIKmCU5mEhkgo3FI_E8lH570oBdIw&skey=b20c8ebc9802c116&v=v29": {
+    "ctype": "text/html; charset=utf-8",
+    "file": "external/521ad31d684e46c5.html",
+    "url": "https://fonts.gstatic.com/l/font?kit=5aUu9-KzpRiLCAt4Unrc-xIKmCU5mEhkgo3FI_E8lH570oBdIw&skey=b20c8ebc9802c116&v=v29"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPh0UvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/21fda0730b10ad2a.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPh0UvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPhEUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/27be261a5a63b8dc.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPhEUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi0UvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/d637648b43b4ebd3.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi0UvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi4UvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/24c5cdeddd898ae7.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi4UvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi8UvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/13ca0f218c5740aa.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPi8UvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiAUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/bbb36bc4def23c03.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiAUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiIUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/03f0ef2dcdc7f86e.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiIUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiMUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/f4c602ac1e5be0a5.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiMUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiQUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/d7d14fc6c539d8dc.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiQUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiYUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/d753f43c76fa3dc7.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPiYUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPigUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/942fefe0f1060bf5.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPigUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPikUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/87d7f0249450e5eb.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPikUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPioUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/33416431441a3ead.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPioUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPisUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/b1e19d27ff0d8af1.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPisUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj0UvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/608b861735b21df6.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj0UvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj4UvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/0cad3d1df10c7d77.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj4UvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj8UvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/3233b7991ea05db7.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPj8UvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjAUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/c825f7ab498f8773.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjAUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjEUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/4298b94549d4e8bc.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjEUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjIUvQ.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/1562a1cf1810a6ec.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjIUvQ.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjMUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/29d7f120e57a8354.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjMUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjYUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/dc08b8c258710d60.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjYUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjcUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/9bc48bb7716e7040.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjcUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjkUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/f21103fe29836065.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjkUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjsUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/f45acc71199e2217.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjsUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjwUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/6e7c31f1a644da07.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjwUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPlwUvaYr.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/e8c53c15bb37c0cc.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesans/v77/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPlwUvaYr.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVngZjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/c1e2259297f34e6e.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVngZjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnkdjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/cd0f1f64d014fc50.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnkdjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnktjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/c0e37003f8e84d27.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnktjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmFjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/8c6340dd07c4dad4.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmFjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmNjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/7c6b1d1bdd165bc1.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmNjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmRjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/780f073cbf6f5406.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmRjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmVjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/a25c086116d723fc.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmVjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmZjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/4beff80c4950e323.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmZjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmdjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/6fd3f1079df8a361.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmdjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmhjtg.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/e210d3bfe1389295.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmhjtg.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmljtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/78adebd7a216feb8.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmljtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmpjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/56298ef2ce54c99a.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmpjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmtjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/437f2430e109bc40.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmtjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmxjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/0292072458076d6a.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnmxjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnn5jtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/1b4346a74a714384.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnn5jtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnBjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/81a33c6b0c24a0f1.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnBjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnFjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/bd4aff216f8dd735.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnFjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnJjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/a342848f1a515bad.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnJjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnNjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/5df3eaca55df3b03.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnNjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnRjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/476fbd169df393d8.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnRjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnVjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/a2de622004429b3e.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnVjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnndjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/c768e5c656741523.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnndjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnhjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/dc24431ab3fd67d5.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnhjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnljtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/d45616df3fdb197a.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnljtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnpjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/40f491959ae0e9ac.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnpjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnxjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/f77990e2a4a81ff2.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oLlVnnxjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTngZjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/2a398c79f1f91e4c.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTngZjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnkdjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/344f8659498d9554.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnkdjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnktjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/674de85833cf9628.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnktjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmFjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/1d77125532a4bdb9.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmFjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmNjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/1fabe55a9fab2b44.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmNjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmRjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/d173740028daba9e.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmRjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmVjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/fa5bb64580618846.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmVjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmZjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/96341845d61f9105.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmZjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmdjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/66268b49cc6a1f06.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmdjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmhjtg.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/62c3a08bd0224649.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmhjtg.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmljtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/70dd4723f62c776f.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmljtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmpjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/b4beb0f7ef3bf75f.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmpjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmtjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/6a33db3d856b12d5.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmtjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmxjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/34cc5162c37a0af8.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnmxjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnn5jtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/698690bed8178ad8.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnn5jtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnBjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/4b038a37d8dc7571.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnBjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnFjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/8c9e97399a1bd44a.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnFjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnJjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/8a63efe62a065b5f.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnJjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnNjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/692237515e238986.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnNjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnRjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/65165546d160224e.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnRjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnVjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/0fa9610699966fc7.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnVjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnndjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/ce63a1156c1799d6.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnndjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnhjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/dc74301a0076113e.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnhjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnljtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/5de78be5a96ea947.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnljtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnpjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/f7f8aa92848c8772.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnpjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnxjtiu7.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/5f07b31b81921855.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUp9-KzpRiLCAt4Unrc-xIKmCU5oPFTnnxjtiu7.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qCR2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/c8d0dbdd07300a34.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qCR2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qE52i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/21a33608ddfd451e.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qE52i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEF2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/a8978bfa98adf9d0.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEF2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEN2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/67393c077cf0072f.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEN2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qER2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/7d5b6ac603f9cd99.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qER2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEV2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/0d3c7109680864c1.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEV2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEZ2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/0ed37954dff1d9af.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEZ2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEd2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/afccfa46b634df8a.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEd2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEh2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/6f799e492c6002dd.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEh2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEl2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/6c5f3e03370b7b7f.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEl2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEp2iw.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/a27ca7a988b8f80b.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEp2iw.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEt2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/ea476fae43ce0c85.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEt2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qF52i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/9e7de23bf656c8f6.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qF52i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFB2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/4e2a8e8116f1305b.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFB2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFF2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/21ae519add1a823c.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFF2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFJ2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/9827a4a5988ac45f.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFJ2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFN2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/967171c9c7afddc4.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFN2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFV2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/761c7205f15c3f60.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFV2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFZ2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/6054c5e8a03237c8.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFZ2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFd2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/c20f2f267a79f945.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFd2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFh2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/4b2e1d8920309ba7.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFh2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFp2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/bab8adfef7ca1471.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFp2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFt2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/a291da15201a7a25.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFt2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFx2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/c22be5c5496f33a5.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qFx2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qGV2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/092f48648f124f30.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qGV2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qGl2i1dC.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/ac6ff1fdb45f1b80.woff2",
+    "url": "https://fonts.gstatic.com/s/googlesanstext/v29/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qGl2i1dC.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtt3OmDyw.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/100b61cd4ee3e310.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtt3OmDyw.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevttHOmDyw.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/bfd397af39e4365b.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevttHOmDyw.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevttXOmDyw.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/d8b6469c40805956.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevttXOmDyw.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevttnOmDyw.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/54bb9b5ac73502c7.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevttnOmDyw.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtuHOmDyw.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/f7745c2d1bed6e45.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtuHOmDyw.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtuXOm.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/726aff3bac8e4948.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtuXOm.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtunOmDyw.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/2be42283415ebcb4.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtunOmDyw.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtvXOmDyw.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/4bc6e6e58869dab1.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0ZIpQlx3QUlC5A4PNr4C5OaxRsfNNlKbCePevtvXOmDyw.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5a3du2ui.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/e26b074227076e19.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5a3du2ui.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5a7duw.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/40ec04526bf3a10c.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5a7duw.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aDdu2ui.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/affe02fefe658da7.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aDdu2ui.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aHdu2ui.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/8f33a70ac7a50393.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aHdu2ui.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aLdu2ui.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/7895974648551fa1.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aLdu2ui.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aPdu2ui.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/9ab21e52b24cf2e3.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aPdu2ui.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5a_du2ui.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/4110e289850bee2f.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5a_du2ui.woff2"
+  },
+  "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5ardu2ui.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/cf9294925cb4043c.woff2",
+    "url": "https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5ardu2ui.woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBGEe.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/b5151e8569c4a2d0.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3-UBGEe.woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBGEe.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/0249f65a2d225ef1.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3CUBGEe.woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBGEe.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/210e0792d785310d.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBGEe.woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBGEe.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/f0106b44131189c8.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBGEe.woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3OUBGEe.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/bbbbbd37d619d97f.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3OUBGEe.woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/f6655444b182b525.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe.woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/0f7fcdc8ea1a3358.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBGEe.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/ba5507f28f7cb6dd.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMawCUBGEe.woff2"
+  },
+  "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe.woff2": {
+    "ctype": "font/woff2",
+    "file": "external/da69b94eb87899e4.woff2",
+    "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe.woff2"
+  },
+  "https://img.youtube.com/vi/6p15BO6XovM/hqdefault.jpg": {
+    "ctype": "image/jpeg",
+    "file": "external/9193e80cf8fcea2c.jpg",
+    "url": "https://img.youtube.com/vi/6p15BO6XovM/hqdefault.jpg"
+  },
+  "https://img.youtube.com/vi/FQU0urCgoYA/hqdefault.jpg": {
+    "ctype": "image/jpeg",
+    "file": "external/ae2d65edd5f08dac.jpg",
+    "url": "https://img.youtube.com/vi/FQU0urCgoYA/hqdefault.jpg"
+  },
+  "https://img.youtube.com/vi/KA1ZreNYOUo/hqdefault.jpg": {
+    "ctype": "image/jpeg",
+    "file": "external/18f8dd8131d087d4.jpg",
+    "url": "https://img.youtube.com/vi/KA1ZreNYOUo/hqdefault.jpg"
+  },
+  "https://img.youtube.com/vi/PE13OzqmviE/hqdefault.jpg": {
+    "ctype": "image/jpeg",
+    "file": "external/3e3c350fee064666.jpg",
+    "url": "https://img.youtube.com/vi/PE13OzqmviE/hqdefault.jpg"
+  },
+  "https://img.youtube.com/vi/Szt20IgahbI/hqdefault.jpg": {
+    "ctype": "image/jpeg",
+    "file": "external/7e4c125ebeb473f7.jpg",
+    "url": "https://img.youtube.com/vi/Szt20IgahbI/hqdefault.jpg"
+  },
+  "https://img.youtube.com/vi/UkKNOUHgsyE/hqdefault.jpg": {
+    "ctype": "image/jpeg",
+    "file": "external/81ef9f4d96f1f940.jpg",
+    "url": "https://img.youtube.com/vi/UkKNOUHgsyE/hqdefault.jpg"
+  },
+  "https://img.youtube.com/vi/fvzGx3nwnx4/hqdefault.jpg": {
+    "ctype": "image/jpeg",
+    "file": "external/d196680850ff5002.jpg",
+    "url": "https://img.youtube.com/vi/fvzGx3nwnx4/hqdefault.jpg"
+  },
+  "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetPlaceWidgetMetadata": {
+    "ctype": "application/json+protobuf; charset=UTF-8",
+    "file": "external/a803e532dedfb30c.bin",
+    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetPlaceWidgetMetadata"
+  },
+  "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo": {
+    "ctype": "application/json+protobuf; charset=UTF-8",
+    "file": "external/7ffdc24997f7cf76.bin",
+    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo"
+  },
+  "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/InitMapsJwt": {
+    "ctype": "application/json+protobuf; charset=UTF-8",
+    "file": "external/7048d1365b8e2b6b.bin",
+    "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/InitMapsJwt"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/common.js": {
+    "ctype": "text/javascript",
+    "file": "external/f8af3b0f2fc7c319.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/common.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/controls.js": {
+    "ctype": "text/javascript",
+    "file": "external/d9ccbf09459cecd5.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/controls.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/geometry.js": {
+    "ctype": "text/javascript",
+    "file": "external/990d22a81da51290.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/geometry.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/log.js": {
+    "ctype": "text/javascript",
+    "file": "external/50f5200c8b8d0c12.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/log.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/main.js": {
+    "ctype": "text/javascript",
+    "file": "external/9a88f6772571c27b.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/main.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/map.js": {
+    "ctype": "text/javascript",
+    "file": "external/9614d8bcff1fce3e.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/map.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/onion.js": {
+    "ctype": "text/javascript",
+    "file": "external/d562aab4ae3c53c7.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/onion.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/places.js": {
+    "ctype": "text/javascript",
+    "file": "external/2726712ef17fc911.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/places.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/places_impl.js": {
+    "ctype": "text/javascript",
+    "file": "external/fdc6cc767e73c379.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/places_impl.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/search.js": {
+    "ctype": "text/javascript",
+    "file": "external/10d2c8e8e1d5bbb2.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/search.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/search_impl.js": {
+    "ctype": "text/javascript",
+    "file": "external/d5e077c964082b7d.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/search_impl.js"
+  },
+  "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/util.js": {
+    "ctype": "text/javascript",
+    "file": "external/02e8c449eef88290.js",
+    "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/util.js"
+  },
+  "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i47946546&2i27965726&2e1&3u18&4m2&1u640&2u506&5m6&1e0&5sen&6sin&10b1&12b1&14i47083502&8e1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=6914": {
+    "ctype": "image/png",
+    "file": "external/7fc9610791fa3a89.png",
+    "url": "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i47946546&2i27965726&2e1&3u18&4m2&1u640&2u506&5m6&1e0&5sen&6sin&10b1&12b1&14i47083502&8e1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=6914"
+  },
+  "https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&paint_origin=&libraries=geometry,search&v=weekly&loading=async&language=en&region=in&experimentation=allowed&callback=onApiLoad": {
+    "ctype": "text/javascript; charset=UTF-8",
+    "file": "external/c00794738d503035.js",
+    "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&paint_origin=&libraries=geometry,search&v=weekly&loading=async&language=en&region=in&experimentation=allowed&callback=onApiLoad"
+  },
+  "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true": {
+    "ctype": "application/json; charset=UTF-8",
+    "file": "external/402bae4d36af3df3.json",
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true"
+  },
+  "https://maps.gstatic.com/mapfiles/openhand_8_8.cur": {
+    "ctype": "image/bmp",
+    "file": "external/acda200be65bb1e3.bmp",
+    "url": "https://maps.gstatic.com/mapfiles/openhand_8_8.cur"
+  },
+  "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/init_embed.js": {
+    "ctype": "text/javascript",
+    "file": "external/e8f692a55aa54d6a.js",
+    "url": "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/init_embed.js"
+  },
+  "https://places.googleapis.com/$rpc/google.maps.places.v1.Places/GetPlace": {
+    "ctype": "application/json+protobuf; charset=UTF-8",
+    "file": "external/0b565de8727ddcf1.bin",
+    "url": "https://places.googleapis.com/$rpc/google.maps.places.v1.Places/GetPlace"
+  },
+  "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d874.9303035475359!2d77.206242!3d28.697985!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfdee1cef57bf%3A0x8b04de41d9b2ee!2sVidya%20Kendra!5e0!3m2!1sen!2sin!4v1771353087011!5m2!1sen!2sin": {
+    "ctype": "text/html; charset=UTF-8",
+    "file": "external/5ecf2b435b3c2f86.html",
+    "url": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d874.9303035475359!2d77.206242!3d28.697985!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfdee1cef57bf%3A0x8b04de41d9b2ee!2sVidya%20Kendra!5e0!3m2!1sen!2sin!4v1771353087011!5m2!1sen!2sin"
+  },
+  "https://www.google.com/maps/vt?pb=!1m4!1m3!1i18!2i187291!3i109241!1m4!1m3!1i18!2i187291!3i109242!1m4!1m3!1i18!2i187291!3i109243!1m4!1m3!1i18!2i187292!3i109241!1m4!1m3!1i18!2i187293!3i109241!1m4!1m3!1i18!2i187292!3i109242!1m4!1m3!1i18!2i187292!3i109243!1m4!1m3!1i18!2i187293!3i109242!1m4!1m3!1i18!2i187293!3i109243!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e3!12m2!5b1!6b1!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=90015": {
+    "ctype": "application/json",
+    "file": "external/f9165060a72a51aa.json",
+    "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i18!2i187291!3i109241!1m4!1m3!1i18!2i187291!3i109242!1m4!1m3!1i18!2i187291!3i109243!1m4!1m3!1i18!2i187292!3i109241!1m4!1m3!1i18!2i187293!3i109241!1m4!1m3!1i18!2i187292!3i109242!1m4!1m3!1i18!2i187292!3i109243!1m4!1m3!1i18!2i187293!3i109242!1m4!1m3!1i18!2i187293!3i109243!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e3!12m2!5b1!6b1!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=90015"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i14!2i11705!3i6827!4i256!2m1!1e1!3m12!2sen!3sIN!5e289!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmx8cC52Om9mZg!4e0!5m1!1e3!23i47083502&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=98039": {
+    "ctype": "image/jpeg",
+    "file": "external/15ecfd76c86c720d.jpg",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i14!2i11705!3i6827!4i256!2m1!1e1!3m12!2sen!3sIN!5e289!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmx8cC52Om9mZg!4e0!5m1!1e3!23i47083502&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=98039"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187291!3i109241!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=47289": {
+    "ctype": "image/webp",
+    "file": "external/dbbe92b6fd7b59a9.webp",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187291!3i109241!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=47289"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187291!3i109242!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=115440": {
+    "ctype": "image/webp",
+    "file": "external/26b86cd90878ce35.webp",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187291!3i109242!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=115440"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187291!3i109243!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=52520": {
+    "ctype": "image/webp",
+    "file": "external/d0ce18cff7f83cac.webp",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187291!3i109243!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=52520"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187292!3i109241!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=44015": {
+    "ctype": "image/webp",
+    "file": "external/e18211cda7e6698a.webp",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187292!3i109241!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=44015"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187292!3i109242!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=112166": {
+    "ctype": "image/webp",
+    "file": "external/ba34a488973785de.webp",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187292!3i109242!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=112166"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187292!3i109243!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=49246": {
+    "ctype": "image/webp",
+    "file": "external/aef3bd77810afcae.webp",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187292!3i109243!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=49246"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187293!3i109241!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=40741": {
+    "ctype": "image/webp",
+    "file": "external/e8e97022a1ef11f8.webp",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187293!3i109241!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=40741"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187293!3i109242!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=108892": {
+    "ctype": "image/webp",
+    "file": "external/26cf3c94aff4b4be.webp",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187293!3i109242!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=108892"
+  },
+  "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187293!3i109243!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=45972": {
+    "ctype": "image/webp",
+    "file": "external/b5154e76bc4009b3.webp",
+    "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i18!2i187293!3i109243!4i256!2m3!1e0!2sm!3i807574658!2m3!1e2!2sspotlit!5i1!3m13!2sen!3sIN!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y4110939759011911615!2y39130374396818158!2s%2Fg%2F1td11n4_!4m2!1x286976899!2x772070348!15sgcid%3Acoaching_center!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=45972"
+  }
+}

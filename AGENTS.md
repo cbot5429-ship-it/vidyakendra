@@ -16,11 +16,11 @@ Vidya Kendra marketing website (live: `https://www.vidyakendra.com/`). Goal: imp
 
 - ✅ Live-site audit completed with `webapp-testing` (Playwright + axe-core) on 2026-12-18. All 5 routes return 200; no JS errors or failed resources; mobile has no horizontal overflow; mobile menu, carousel, course modal, and form happy path work.
 - ✅ Initial `wget` mirror completed into `reference/www.vidyakendra.com/` (retained as read-only reference).
-- ⏳ Mirror-0: full offline mirror into `mirror/` is the next task.
+- ✅ Mirror-0: full offline mirror built in `mirror/` and verified with `webapp-testing`.
 - ✅ Decisions: fixes will be applied to the **mirror as a local working copy**; deployment is **local only for now**; first commit is `AGENTS.md` only.
 - ⛔ P0-1 remains blocked: client chose to keep the phone-number question open.
-- ⏳ No application code changes made yet.
-- Git: branch `main`, baseline commit for `AGENTS.md` being created.
+- ⏳ No fixes applied yet; P0-2 is next.
+- Git: branch `main`, baseline commit `901d43c` (`AGENTS.md` only) created.
 
 ## Conventions
 
@@ -43,7 +43,7 @@ Vidya Kendra marketing website (live: `https://www.vidyakendra.com/`). Goal: imp
 
 ### Prerequisite
 
-- ⏳ Mirror-0 — Build a full offline mirror in `mirror/` (all pages, all `srcset` variants, lazy chunks, PDFs, external fonts/thumbnails, rewritten links, local serve helper).
+- ✅ Mirror-0 — Built a full offline mirror in `mirror/` (all pages, all `srcset` variants, lazy chunks, PDFs, external fonts/thumbnails, rewritten links, local serve helper). Verified: 5/5 routes load offline, no broken images, no HTTP errors, no hydration errors; Google Maps is referrer-restricted and remains partial.
 
 ### P0 — Fix first
 
@@ -83,4 +83,5 @@ Vidya Kendra marketing website (live: `https://www.vidyakendra.com/`). Goal: imp
 ## Log
 
 - 2026-12-18 — Created this `AGENTS.md` from the live audit and mirror state. Recorded decisions from the client: keep phone-number question blocked, use mirror as working copy, local-only deployment, full offline mirror in `mirror/`, and `AGENTS.md`-only baseline commit. Assumptions: all dates use `YYYY-MM-DD`; no live site or lead-form submission during verification.
+- 2026-12-18 — Built the full offline mirror with a Playwright crawler (`mirror/tools/build_mirror.py`, `mirror/serve.py`, `mirror/README.md`), replacing the earlier wget snapshot as the working copy. Captured 481 mapped resources (21 MB): 5 rewritten HTML pages, all `srcset` variants, lazy chunks, PDFs, favicon, external fonts/thumbnails. Verified with `webapp-testing`: all 5 routes serve 200 offline, no broken images, no HTTP errors, no hydration errors. Assumption: outbound social/YouTube watch links stay external; Google Maps dynamic tiles remain partial because the API key is referrer-locked to the live domain. Code-mentor-style review found no blocker in the mirror tooling; the only observed console errors are the expected Maps referrer errors.
 
